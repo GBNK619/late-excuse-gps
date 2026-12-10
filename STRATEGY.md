@@ -16,3 +16,7 @@ judge's brief wants it.
 
 The line stays one breath long, well inside the 200-character gate, and it is
 worth repeating to a friend the next time a route goes strange.
+
+## Validation
+
+Ran main.ts twice from a foreign working directory; output byte-identical, 147 characters, one line, within the 1-200 gate.
